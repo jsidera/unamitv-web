@@ -1,16 +1,16 @@
 #EXTM3U
 # Original UnamiTV demo clips. The two HLS channels are prerecorded simulations.
-#EXTINF:-1 tvg-id="tivion.demo.dawn" tvg-logo="https://jsidera.github.io/unamitv-web/media/dawn.jpg" group-title="Live TV - Simulations",Dawn (simulated)
+#EXTINF:-1 tvg-id="unamitv.demo.dawn" tvg-logo="https://jsidera.github.io/unamitv-web/media/dawn.jpg" group-title="Live TV - Simulations",Dawn (simulated)
 https://jsidera.github.io/unamitv-web/media/dawn.m3u8
-#EXTINF:-1 tvg-id="tivion.demo.night" tvg-logo="https://jsidera.github.io/unamitv-web/media/night.jpg" group-title="Live TV - Simulations",Nightfall (simulated)
+#EXTINF:-1 tvg-id="unamitv.demo.night" tvg-logo="https://jsidera.github.io/unamitv-web/media/night.jpg" group-title="Live TV - Simulations",Nightfall (simulated)
 https://jsidera.github.io/unamitv-web/media/night.m3u8
-#EXTINF:60 tvg-id="tivion.demo.ember" tvg-logo="https://jsidera.github.io/unamitv-web/media/ember.jpg" group-title="Movies - Landscapes",Ember Valley
+#EXTINF:60 tvg-id="unamitv.demo.ember" tvg-logo="https://jsidera.github.io/unamitv-web/media/ember.jpg" group-title="Movies - Landscapes",Ember Valley
 https://jsidera.github.io/unamitv-web/media/ember.mp4
-#EXTINF:60 tvg-id="tivion.demo.jade" tvg-logo="https://jsidera.github.io/unamitv-web/media/jade.jpg" group-title="Movies - Landscapes",Jade Coast
+#EXTINF:60 tvg-id="unamitv.demo.jade" tvg-logo="https://jsidera.github.io/unamitv-web/media/jade.jpg" group-title="Movies - Landscapes",Jade Coast
 https://jsidera.github.io/unamitv-web/media/jade.mp4
-#EXTINF:60 tvg-id="tivion.demo.ice" tvg-logo="https://jsidera.github.io/unamitv-web/media/ice.jpg" group-title="Series - Horizons",Horizons S01E01 - Blue Fjord
+#EXTINF:60 tvg-id="unamitv.demo.ice" tvg-logo="https://jsidera.github.io/unamitv-web/media/ice.jpg" group-title="Series - Horizons",Horizons S01E01 - Blue Fjord
 https://jsidera.github.io/unamitv-web/media/ice.mp4
-#EXTINF:60 tvg-id="tivion.demo.rose" tvg-logo="https://jsidera.github.io/unamitv-web/media/rose.jpg" group-title="Series - Horizons",Horizons S01E02 - Rose Ridge
+#EXTINF:60 tvg-id="unamitv.demo.rose" tvg-logo="https://jsidera.github.io/unamitv-web/media/rose.jpg" group-title="Series - Horizons",Horizons S01E02 - Rose Ridge
 https://jsidera.github.io/unamitv-web/media/rose.mp4
-#EXTINF:60 tvg-id="tivion.demo.moss" tvg-logo="https://jsidera.github.io/unamitv-web/media/moss.jpg" group-title="Series - Horizons",Horizons S01E03 - Emerald Peak
+#EXTINF:60 tvg-id="unamitv.demo.moss" tvg-logo="https://jsidera.github.io/unamitv-web/media/moss.jpg" group-title="Series - Horizons",Horizons S01E03 - Emerald Peak
 https://jsidera.github.io/unamitv-web/media/moss.mp4
